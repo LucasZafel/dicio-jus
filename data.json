@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Habeas Corpus",
+    "definition": "É uma ação judicial que tem como objetivo proteger o direito de liberdade de locomoção de um indivíduo. É utilizado quando alguém é preso ou detido ilegalmente, ou quando há uma ameaça iminente de que isso aconteça.",
+    "link": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/habeas-corpus"
+  },
+  {
+    "term": "Jurisprudência",
+    "definition": "Conjunto de decisões, interpretações e aplicações da lei feitas pelos tribunais superiores em casos semelhantes. Serve como um guia para futuros julgamentos, buscando uniformizar a aplicação do direito.",
+    "link": "https://www.aurum.com.br/blog/o-que-e-jurisprudencia/"
+  },
+  {
+    "term": "Trânsito em Julgado",
+    "definition": "Expressão usada para indicar que uma decisão judicial se tornou definitiva, não cabendo mais nenhum tipo de recurso. A decisão se torna imutável e indiscutível dentro do processo.",
+    "link": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/transito-em-julgado"
+  },
+  {
+    "term": "Vade Mecum",
+    "definition": "É uma compilação de legislação, súmulas de tribunais e outros textos normativos importantes, muito utilizada por estudantes e profissionais do Direito como uma fonte de consulta rápida e essencial.",
+    "link": "https://www.aurum.com.br/blog/vade-mecum/"
+  },
+  {
+    "term": "Usucapião",
+    "definition": "É uma forma de adquirir a propriedade de um bem (móvel ou imóvel) pelo uso contínuo e prolongado, desde que atendidos os requisitos legais, como o tempo de posse e a intenção de ser dono.",
+    "link": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/usucapiao"
+  },
+  {
+    "term": "Recurso Especial",
+    "definition": "Tipo de recurso direcionado ao Superior Tribunal de Justiça (STJ) que visa discutir questões relacionadas à interpretação de leis federais. Não reexamina fatos, apenas o direito aplicado.",
+    "link": "https://www.aurum.com.br/blog/recurso-especial/"
+  },
+  {
+    "term": "Mandado de Segurança",
+    "definition": "Ação judicial utilizada para proteger um direito líquido e certo que não seja amparado por Habeas Corpus ou Habeas Data, quando o responsável pela ilegalidade ou abuso de poder for uma autoridade pública.",
+    "link": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/mandado-de-seguranca"
+  },
+  {
+    "term": "Petição Inicial",
+    "definition": "É o documento que dá início a um processo judicial. Nele, o autor apresenta sua causa de pedir (os fatos e os fundamentos jurídicos) e o seu pedido ao juiz, solicitando a proteção de um direito.",
+    "link": "https://www.aurum.com.br/blog/peticao-inicial/"
+  },
+  {
+    "term": "Agravo de Instrumento",
+    "definition": "Recurso utilizado para contestar decisões interlocutórias, ou seja, decisões do juiz que não encerram o processo, mas resolvem questões importantes durante seu andamento e podem causar prejuízo imediato a uma das partes.",
+    "link": "https://www.aurum.com.br/blog/agravo-de-instrumento/"
+  },
+  {
+    "term": "Súmula Vinculante",
+    "definition": "Enunciado aprovado pelo Supremo Tribunal Federal (STF) que tem efeito obrigatório para todos os órgãos do Poder Judiciário e para a administração pública, pacificando a interpretação de uma norma constitucional.",
+    "link": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/sumula-vinculante"
+  }
+]

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DICIO JUS</title>
+    <!-- Importação da folha de estilos CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho da página -->
+    <header>
+        <div id="logo-container">
+            <!-- Ícone que representa a balança da justiça e uma lupa -->
+            <i class="fa-solid fa-scale-balanced"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="header-text">
+            <h1>DICIO.JUS</h1>
+            <P>Dicionário Jurídico - Seu guia rápido para os termos mais comuns do mundo do Direito</P>
+            
+        </div>
+    </header>
+
+    <!-- Conteúdo principal da aplicação -->
+    <main>
+        <!-- Seção de busca -->
+        <section id="search-section">
+            <input type="text" id="searchInput" placeholder="Pesquise por um termo..." aria-label="Campo de pesquisa de termos jurídicos">
+            <button id="searchButton">Buscar</button>
+        </section>
+
+        <!-- Seção onde os termos do dicionário serão exibidos -->
+        <section id="dictionary-container">
+            <!-- Os termos serão carregados aqui via JavaScript -->
+        </section>
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <p>&copy; 2025 Desenvolvido na Imersão Dev com Alura + Google</p>
+    </footer>
+
+    <!-- Links de redes sociais fixos -->
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/felipe-lucas-d0211p/" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/LucasZafel" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.alura.com.br/" target="_blank" aria-label="Alura">
+            <i class="fas fa-graduation-cap"></i>
+        </a>
+    </div>
+
+    <!-- Botão "Voltar ao Topo" -->
+    <button id="backToTopBtn" title="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Importação do script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

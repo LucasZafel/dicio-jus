@@ -1,0 +1,232 @@
+/* --- GERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- CABEÇALHO --- */
+header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem 2rem; /* Ajustado o padding */
+    border-bottom: 4px solid #3498db;
+    display: flex; /* Habilita o Flexbox */
+    align-items: center; /* Alinha os itens verticalmente */
+    gap: 1.5rem; /* Espaço entre a logo e o texto */
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+    text-align: left; /* Alinha o texto à esquerda */
+}
+
+header p {
+    text-align: left; /* Alinha o texto à esquerda */
+}
+
+/* --- LOGO --- */
+#logo-container {
+    font-size: 4rem; /* Tamanho base para os ícones */
+    color: #3498db; /* Cor de destaque */
+    position: relative; /* Necessário para o posicionamento do ícone de livro */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Posiciona o ícone de lupa sobre a balança */
+#logo-container .fa-magnifying-glass {
+    position: absolute;
+    font-size: 2rem; /* Tamanho da lupa */
+    color: #ecf0f1; /* Cor branca para contrastar */
+    background-color: #3498db; /* Fundo circular na cor de destaque */
+    padding: 0.5rem;
+    border-radius: 50%; /* Deixa o fundo redondo */
+    right: -13px; /* Posição à direita */
+    bottom: -7px; /* Posição abaixo */
+    z-index: 1; /* Garante que fique na frente */
+}
+
+/* --- CONTEÚDO PRINCIPAL --- */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* --- SEÇÃO DE BUSCA --- */
+#search-section {
+    display: flex;
+    gap: 0.5rem; /* Adiciona um pequeno espaço entre o input e o botão */
+    margin-bottom: 2rem;
+}
+
+#searchInput {
+    flex-grow: 1; /* Faz o input ocupar o espaço disponível */
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+
+/* --- ESTILOS DO BOTÃO DE BUSCA --- */
+#searchButton {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    background-color: #3498db; /* Cor de destaque da página */
+    color: #ecf0f1; /* Cor do texto do cabeçalho */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.3s ease; /* Animação suave na cor de fundo */
+}
+
+#searchButton:hover {
+    background-color: #2980b9; /* Tom de azul um pouco mais escuro */
+}
+
+
+/* --- CONTAINER DO DICIONÁRIO (GRID) --- */
+#dictionary-container {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 coluna por padrão */
+    gap: 1.5rem;
+}
+
+/* --- CARD DE TERMO --- */
+.term-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    opacity: 0; /* Começa invisível para animação */
+    transform: translateY(20px); /* Posição inicial para animação */
+    animation: fadeIn 0.5s forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.term-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.term-card h2 {
+    color: #3498db;
+    margin-bottom: 0.5rem;
+    border-left: 4px solid #2c3e50;
+    padding-left: 0.8rem;
+}
+
+.term-card p {
+    color: #555;
+}
+
+/* --- LINK "SAIBA MAIS" DENTRO DO CARD --- */
+.learn-more-link {
+    display: inline-block; /* Permite aplicar margin-top */
+    margin-top: 1rem; /* Espaço acima do link */
+    color: #3498db; /* Cor de destaque */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: bold; /* Deixa o texto em negrito */
+    transition: color 0.3s ease;
+}
+
+.learn-more-link:hover {
+    color: #2980b9; /* Escurece a cor ao passar o mouse */
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+/* Estilo para o ícone dentro do link "Saiba mais" */
+.learn-more-link .fas {
+    font-size: 0.8em; /* Deixa o ícone um pouco menor que o texto */
+    vertical-align: middle; /* Alinha o ícone verticalmente com o texto */
+}
+
+
+/* Animação para o surgimento dos cards */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- RODAPÉ --- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+}
+
+/* --- LINKS SOCIAIS FIXOS --- */
+.social-links {
+    position: fixed; /* Posição fixa na tela */
+    bottom: 1.5rem; /* Distância da parte inferior */
+    right: 1.5rem; /* Distância da parte direita */
+    display: flex;
+    flex-direction: row; /* Ícones empilhados verticalmente */
+    gap: 1rem; /* Espaço entre os ícones */
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+}
+
+.social-links a {
+    color: #6d7a88; /* Cor dos ícones */
+    font-size: 1.8rem; /* Tamanho dos ícones */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #3498db; /* Cor ao passar o mouse */
+    transform: scale(1.2); /* Aumenta o tamanho do ícone */
+}
+
+/* --- BOTÃO VOLTAR AO TOPO --- */
+#backToTopBtn {
+    display: none; /* Começa escondido */
+    position: fixed; /* Posição fixa na tela */
+    bottom: 20px; /* Distância da parte inferior */
+    left: 20px; /* Distância da parte esquerda */
+    z-index: 1001; /* Garante que fique acima dos links sociais */
+    border: none;
+    outline: none;
+    background-color: #3498db; /* Cor de destaque */
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 50%; /* Formato circular */
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, opacity 0.4s, transform 0.3s;
+}
+
+#backToTopBtn:hover {
+    background-color: #2980b9; /* Cor mais escura ao passar o mouse */
+    transform: translateY(-3px); /* Leve elevação */
+}
+
+
+/* --- RESPONSIVIDADE --- */
+@media (min-width: 768px) {
+    /* Em telas maiores, exibe os cards em 2 colunas */
+    #dictionary-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
